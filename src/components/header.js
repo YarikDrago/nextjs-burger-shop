@@ -1,4 +1,5 @@
 import {SiBurgerking} from 'react-icons/si'
+import Link from "next/link";
 
 const Header = () => {
   return (
@@ -8,13 +9,13 @@ const Header = () => {
       </div>
       <nav>
         {/* Домой */}
-        <a>Home</a>
+        <Link href={'/'}>Home</Link>
         {/* О нас */}
-        <a>About Us</a>
+        <Link href={'/about'}>About Us</Link>
         {/* Отзывы */}
-        <a>Reviews</a>
+        <Link href={'/reviews'}>Reviews</Link>
         {/* Бургеры */}
-        <a>Burgers</a>
+        <Link href={'/burgers'}>Burgers</Link>
       </nav>
     </header>
   );
