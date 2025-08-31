@@ -2,6 +2,11 @@ import Link from "next/link";
 import styles from '../styles/Home.module.css'
 import Image from "next/image";
 
+export const metadata = {
+  title: "Fat burgers | Main",
+  description: "Best fat burgers in town 🍔",
+};
+
 export default function Home() {
   return (
     <div className={styles.container}>
