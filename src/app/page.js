@@ -1,13 +1,15 @@
-import styles from "./page.module.css";
 import Link from "next/link";
+import styles from '../styles/Home.module.css'
 
 export default function Home() {
   return (
-    <div className={styles.page}>
+    <div className={styles.container}>
       {/* Главная */}
-      <h1>Main page</h1>
+      <h1 className={`${styles.title} font-effect-fire-animation`}>Main page</h1>
+      <p className={styles.text}>What is the perfect burger? </p>
+      <p className={styles.text}>Some more facts about burgers...</p>
       {/* Все бургеры */}
-      <Link href={'/burgers'}>All burgers</Link>
+      <Link href={'/burgers'} className={styles.btn}>All burgers</Link>
     </div>
   );
 }
