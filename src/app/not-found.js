@@ -1,6 +1,19 @@
+"use client";
+
 import Link from "next/link";
+import {useEffect} from "react";
+import {useRouter} from "next/navigation";
 
 const NotFoundPage = () => {
+  const router = useRouter()
+
+  useEffect(() => {
+    setTimeout(() => {
+      router.push('/')
+    }, 3000)
+    console.log("Test")
+  }, [])
+
   return (
     <div className={'not-found'}>
       {/* Ой... */}
