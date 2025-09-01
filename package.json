@@ -6,9 +6,13 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "json-server": "json-server --watch db.json --port 5000",
+    "serve": "concurrently \"npm run dev\" \"npm run json-server\""
   },
   "dependencies": {
+    "concurrently": "^9.2.1",
+    "json-server": "^1.0.0-beta.3",
     "next": "15.5.2",
     "react": "19.1.0",
     "react-dom": "19.1.0",

@@ -1,4 +1,9 @@
-const Burgers = () => {
+const Burgers = async () => {
+  const res = await fetch('http://localhost:5000/items')
+  const data = await res.json()
+
+  console.log("data:", data)
+
   return (
     <div>
       {/* Наши бургеры */}
