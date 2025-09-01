@@ -1,5 +1,7 @@
 .imageContainer {
+    position: relative;
     max-width: 150px;
+    height: fit-content;
 }
 .burgerCard {
     color: #2E2E2E;
