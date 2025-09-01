@@ -1,5 +1,10 @@
 async function getBurger(id) {
-  const res = await fetch(`http://localhost:5000/items/${id}`)
+  const res = await fetch(`http://localhost:5000/items/${id}`, {
+    cache: "no-store", // to always download a fresh data from the server (not from the cache)
+  })
+  if (!res.ok) {
+    throw new Error('Failed to fetch burger')
+  }
   return res.json()
 }
 
